@@ -1,0 +1,16 @@
+<div class="flex flex-col items-center mt-10 space-y-4">
+    <p class="text-lg font-semibold">about works!</p>
+    <button (click)="submit()" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">clique</button>
+
+    @if(mostrar()) {
+        <p class="text-lg font-semibold">titulo</p>
+    } @else if(feliz) {
+        <p class="text-lg font-semibold">titulo feliz</p>
+    } @else {
+        <p class="text-lg font-semibold">não tem titulo</p>
+    }
+
+    @for(item of items; track item) {
+        <p class="text-lg font-semibold">{{ item }}</p>
+    }
+</div>
