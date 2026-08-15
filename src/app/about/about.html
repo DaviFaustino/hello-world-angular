@@ -13,4 +13,6 @@
     @for(item of items; track item) {
         <p class="text-lg font-semibold">{{ item }}</p>
     }
+
+    <app-box minhaPropsDeFora="Olá, mundo!" (emitindoValor)="receberValor($event)"></app-box>
 </div>
